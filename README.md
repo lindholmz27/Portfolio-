@@ -24,6 +24,7 @@ Skills: Claude Code, Multi-agent orchestration, Prompt engineering
 |---|---|---|---|---|
 | gridflow | ML traffic-signal optimization for NYC's Midtown East corridor: a PPO RL agent benchmarked against classical signal control in a SUMO simulation. | Python, Reinforcement Learning, FastAPI, React | shipped | [Repo](https://github.com/lindholmz27/gridflow) |
 | pipeline | A Claude Code skill that runs change requests through a plan → build → test agent loop. | Claude Code, Multi-agent orchestration, Prompt engineering | shipped | [Repo](https://github.com/lindholmz27/claude-pipeline-skill) |
+| claude-portfolio-manager-skill | A Claude Code skill that manages a dev portfolio: Obsidian vault, generated public hub, and per-project repos. | Claude Code | shipped | [Repo](https://github.com/lindholmz27/claude-portfolio-manager-skill) |
 | velocity-billing | A work order management system: Electron + React + Express + SQLite. | Electron, React, Express, SQLite, Google APIs | shipped | — |
 
 ## Skills
@@ -37,7 +38,7 @@ Skills: Claude Code, Multi-agent orchestration, Prompt engineering
 - **Express** (working) — velocity-billing
 
 ### Platform
-- **Claude Code** (working) — [pipeline](projects/pipeline.md)
+- **Claude Code** (working) — [pipeline](projects/pipeline.md), [claude-portfolio-manager-skill](projects/claude-portfolio-manager-skill.md)
 - **Electron** (working) — velocity-billing
 
 ### Concept
@@ -50,7 +51,7 @@ Skills: Claude Code, Multi-agent orchestration, Prompt engineering
 - **Google APIs** (working) — velocity-billing
 
 ## Recent activity
-- 2026-12-02 — Set up portfolio manager; added gridflow and velocity-billing.
+- 2026-12-02 — Set up portfolio manager; added gridflow, velocity-billing, and the portfolio-manager Claude Code skill.
 
 ---
 Last updated 2026-12-02.
