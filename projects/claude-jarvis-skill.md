@@ -1,4 +1,4 @@
-# claude-portfolio-manager-skill
+# claude-jarvis-skill
 
 ## Summary
 A Claude Code skill that manages a developer portfolio: an Obsidian vault as source of truth, a generated public hub repo, and per-project repo clones.
@@ -20,4 +20,4 @@ It's a direct extraction of the instructions that were already managing this por
 Shipped and installed as an active Claude Code skill.
 
 ## Links
-- Repo: https://github.com/lindholmz27/claude-portfolio-manager-skill
+- Repo: https://github.com/lindholmz27/claude-jarvis-skill
