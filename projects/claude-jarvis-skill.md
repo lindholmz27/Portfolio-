@@ -9,7 +9,7 @@ A Claude Code skill that manages a developer portfolio: an Obsidian vault as sou
 - Runs privacy/safety checks before every push: secrets scanning across full history (not just the diff), catching a machine's default git identity leaking a sensitive email into commit metadata, and stopping to confirm before publishing anything that looks employer- or client-owned.
 
 ## How it's built
-Packaged the way Claude Code skills are meant to be: a `SKILL.md` with the trigger description, core rules, and a common-requests dispatch table, plus `references/` files for the heavier, less-frequently-needed detail (first-time setup steps, note templates, hub-generation and pre-publish-check rules).
+Packaged the way Claude Code skills are meant to be: a `SKILL.md` with the trigger description, core rules, and a common-requests dispatch table, plus `references/` files for the heavier, less-frequently-needed detail (note templates, hub-generation and pre-publish-check rules).
 
 It's a direct extraction of the instructions that were already managing this portfolio — including rules added after real incidents along the way.
 

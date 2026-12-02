@@ -18,6 +18,13 @@ Skills: Claude Code, Multi-agent orchestration, Prompt engineering
 
 [View project](projects/pipeline.md) · [Repo](https://github.com/lindholmz27/claude-pipeline-skill)
 
+### claude-jarvis-skill
+A Claude Code skill that manages a dev portfolio: Obsidian vault, generated public hub, and per-project repos.
+
+Skills: Claude Code
+
+[View project](projects/claude-jarvis-skill.md) · [Repo](https://github.com/lindholmz27/claude-jarvis-skill)
+
 ## All projects
 
 | Project | Summary | Skills | Status | Link |
